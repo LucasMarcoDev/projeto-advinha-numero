@@ -1,0 +1,19 @@
+@charset "UTF-8";
+
+body{
+    background-image: linear-gradient(to right, orange, red);
+}
+h1{
+    text-align: center;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    gap: 5px
+    ;
+}
+
+p{
+    text-align: center;
+}
